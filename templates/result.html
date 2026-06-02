@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Prediction Result</h1>
+
+    <div class="box">
+        <h2>{{ prediction }}</h2>
+        <p><b>Churn Probability:</b> {{ probability }}%</p>
+    </div>
+
+    <a class="btn" href="/predict_page">Predict Again</a>
+    <a class="btn" href="/">Back Home</a>
+</div>
+
+</body>
+</html>
